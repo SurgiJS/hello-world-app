@@ -11,11 +11,11 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@surgijs/core": "^0.3.0",
-    "@surgijs/store": "^1.0.0"
+    "@surgijs/core": "^0.8.0",
+    "@surgijs/store": "^0.4.0"
   },
   "devDependencies": {
-    "@surgijs/compiler": "^0.3.0",
+    "@surgijs/compiler": "^0.8.0",
     "typescript": "^7.0.2",
     "vite": "^8.0.0",
     "vitest": "^5.1.2"
